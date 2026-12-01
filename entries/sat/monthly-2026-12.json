@@ -1,0 +1,802 @@
+[
+ {
+  "w": "absorb",
+  "passage": "Wetland plants slow the flow of spring floodwater, and the thick soil beneath them can absorb enormous quantities of it. Because the ground soaks up the surge gradually, nearby towns face less danger when snow melts.",
+  "form": "absorb",
+  "wrong_words": [
+   "repel",
+   "filter",
+   "generate"
+  ],
+  "meaning": "Soak up",
+  "wrong_meanings": [
+   "Pay attention",
+   "Bear a cost",
+   "Clean away"
+  ]
+ },
+ {
+  "w": "accumulation",
+  "passage": "Glaciers record climate history in layers of ice. Each layer reflects the yearly accumulation of snow, so scientists can count the layers much as one counts the rings of a tree.",
+  "form": "accumulation",
+  "wrong_words": [
+   "melting",
+   "relocation",
+   "erosion"
+  ],
+  "meaning": "Gradual buildup",
+  "wrong_meanings": [
+   "Sudden loss",
+   "Careful analysis",
+   "Steady decline"
+  ]
+ },
+ {
+  "w": "allocation",
+  "passage": "Economists often study how a society's allocation of scarce resources shapes its growth. A town that devotes most of its workers and money to a single industry may prosper briefly but struggle when that industry declines.",
+  "form": "allocation",
+  "wrong_words": [
+   "donation",
+   "collection",
+   "reduction"
+  ],
+  "meaning": "Distribution",
+  "wrong_meanings": [
+   "Total loss",
+   "Official approval",
+   "Temporary storage"
+  ]
+ },
+ {
+  "w": "aspect",
+  "passage": "The novelist's early reviews focused almost entirely on her plots. Later critics, however, turned to another aspect of her work: the way her carefully observed settings reveal the characters' hidden fears.",
+  "form": "aspect",
+  "wrong_words": [
+   "version",
+   "error",
+   "outcome"
+  ],
+  "meaning": "Feature",
+  "wrong_meanings": [
+   "Direction",
+   "Opinion",
+   "Rival"
+  ]
+ },
+ {
+  "w": "authority",
+  "passage": "Although the young king held the title, real authority in the kingdom rested with the council of nobles. They controlled taxes, appointed judges, and could overrule nearly any royal decree.",
+  "form": "authority",
+  "wrong_words": [
+   "curiosity",
+   "reluctance",
+   "sympathy"
+  ],
+  "meaning": "Power to decide",
+  "wrong_meanings": [
+   "Public approval",
+   "Written record",
+   "Inherited wealth"
+  ]
+ },
+ {
+  "w": "array",
+  "passage": "Visitors to the coral reef are often stunned by the dazzling array of life it supports. Within a single square meter, divers may spot dozens of fish species, along with sponges, shrimp, and anemones.",
+  "form": "array",
+  "wrong_words": [
+   "shortage",
+   "pattern",
+   "absence"
+  ],
+  "meaning": "Wide range",
+  "wrong_meanings": [
+   "Narrow channel",
+   "Careful ranking",
+   "Hidden cluster"
+  ]
+ },
+ {
+  "w": "colony",
+  "passage": "Seabirds often nest in dense groups, and a single cliff may shelter a colony of thousands. Living so close together helps the birds detect predators early, since the alarm calls of one bird warn the rest.",
+  "form": "colony",
+  "wrong_words": [
+   "predator",
+   "species",
+   "nursery"
+  ],
+  "meaning": "Group living together",
+  "wrong_meanings": [
+   "Distant outpost",
+   "Single nest",
+   "Seasonal journey"
+  ]
+ },
+ {
+  "w": "commentary",
+  "passage": "The ancient text was short and cryptic, but later scholars filled several volumes with commentary explaining each line. Readers today often consult these notes first, since the original wording is otherwise hard to follow.",
+  "form": "commentary",
+  "wrong_words": [
+   "forgery",
+   "summary",
+   "rebuttal"
+  ],
+  "meaning": "Explanatory remarks",
+  "wrong_meanings": [
+   "Direct translation",
+   "Public ceremony",
+   "Secret code"
+  ]
+ },
+ {
+  "w": "competent",
+  "passage": "The new manager was not brilliant, but she was competent: she met deadlines, answered questions accurately, and kept the team's work organized. Colleagues who had hoped for dramatic changes were nonetheless reassured by her steady performance.",
+  "form": "competent",
+  "wrong_words": [
+   "reckless",
+   "famous",
+   "generous"
+  ],
+  "meaning": "Capable enough",
+  "wrong_meanings": [
+   "Easily satisfied",
+   "Highly competitive",
+   "Fully rested"
+  ]
+ },
+ {
+  "w": "complication",
+  "passage": "The explorers expected a simple journey upriver, but a complication soon arose: seasonal rains had swollen the current so much that their boats could barely move forward. They waited nearly a month before the water level fell.",
+  "form": "complication",
+  "wrong_words": [
+   "benefit",
+   "tradition",
+   "shortcut"
+  ],
+  "meaning": "Added difficulty",
+  "wrong_meanings": [
+   "Clear explanation",
+   "Minor repair",
+   "Welcome surprise"
+  ]
+ },
+ {
+  "w": "composite",
+  "passage": "The portrait on the wall was not of a real person but of a composite figure. The artist blended features from dozens of volunteers to create a face that suggested no one in particular but felt universally familiar.",
+  "form": "composite",
+  "wrong_words": [
+   "genuine",
+   "fragile",
+   "distant"
+  ],
+  "meaning": "Made of parts",
+  "wrong_meanings": [
+   "Highly polished",
+   "Poorly drawn",
+   "Strictly private"
+  ]
+ },
+ {
+  "w": "comprehension",
+  "passage": "Teachers once assumed that fast readers had the best comprehension, but studies suggest otherwise. Students who paused to summarize each paragraph often grasped the central argument more completely than those who raced ahead.",
+  "form": "comprehension",
+  "wrong_words": [
+   "memorization",
+   "enjoyment",
+   "confidence"
+  ],
+  "meaning": "Understanding",
+  "wrong_meanings": [
+   "Careful copying",
+   "Quick glance",
+   "Loud reading"
+  ]
+ },
+ {
+  "w": "conceptual",
+  "passage": "Early in the project, the architects produced only conceptual sketches, which expressed the building's guiding idea without specifying materials or measurements. Detailed engineering drawings came months later, after the client approved the overall vision.",
+  "form": "conceptual",
+  "wrong_words": [
+   "structural",
+   "decorative",
+   "accidental"
+  ],
+  "meaning": "Based on ideas",
+  "wrong_meanings": [
+   "Highly expensive",
+   "Fully finished",
+   "Easily copied"
+  ]
+ },
+ {
+  "w": "consciousness",
+  "passage": "Philosophers have long debated how physical brain activity gives rise to consciousness, the felt experience of seeing red or tasting salt. No theory has yet explained why a mass of neurons should produce an inner life at all.",
+  "form": "consciousness",
+  "wrong_words": [
+   "ambition",
+   "memory",
+   "behavior"
+  ],
+  "meaning": "Awareness",
+  "wrong_meanings": [
+   "Moral duty",
+   "Physical strength",
+   "Public attention"
+  ]
+ },
+ {
+  "w": "conservation",
+  "passage": "Early in the twentieth century, a growing movement for conservation persuaded governments to set aside large tracts of wilderness. Supporters argued that forests and rivers, once ruined by logging and mining, could not easily be restored.",
+  "form": "conservation",
+  "wrong_words": [
+   "exploitation",
+   "taxation",
+   "exploration"
+  ],
+  "meaning": "Protection",
+  "wrong_meanings": [
+   "Gradual change",
+   "Open display",
+   "Local control"
+  ]
+ },
+ {
+  "w": "contradictory",
+  "passage": "Historians studying the battle faced a puzzle because the surviving reports were contradictory. One commander claimed a decisive victory, while another insisted his army had retreated, and no neutral account exists to settle the matter.",
+  "form": "contradictory",
+  "wrong_words": [
+   "identical",
+   "supportive",
+   "thorough"
+  ],
+  "meaning": "Conflicting",
+  "wrong_meanings": [
+   "Overly simple",
+   "Recently written",
+   "Widely admired"
+  ]
+ },
+ {
+  "w": "corruption",
+  "passage": "Reformers in the growing port city were angered by the corruption that had taken root in the customs office. Officials accepted payments to overlook smuggled goods, so honest merchants paid duties while their dishonest rivals did not.",
+  "form": "corruption",
+  "wrong_words": [
+   "efficiency",
+   "generosity",
+   "rivalry"
+  ],
+  "meaning": "Dishonest conduct",
+  "wrong_meanings": [
+   "Natural decay",
+   "Careless error",
+   "Heavy taxation"
+  ]
+ },
+ {
+  "w": "correlation",
+  "passage": "Data from several cities show a correlation between ice cream sales and drowning deaths. The link does not mean that ice cream causes drowning; both rise in summer, when more people eat treats and swim.",
+  "form": "correlation",
+  "wrong_words": [
+   "contrast",
+   "competition",
+   "compromise"
+  ],
+  "meaning": "Statistical relationship",
+  "wrong_meanings": [
+   "Direct cause",
+   "Fair comparison",
+   "Random error"
+  ]
+ },
+ {
+  "w": "cue",
+  "passage": "Migrating birds depend on environmental cues to time their journeys. Shortening days in autumn signal that food will soon be scarce, and the birds respond by gathering and heading south.",
+  "form": "cues",
+  "wrong_words": [
+   "rewards",
+   "obstacles",
+   "burdens"
+  ],
+  "meaning": "Signals",
+  "wrong_meanings": [
+   "Rules",
+   "Delays",
+   "Rewards"
+  ]
+ },
+ {
+  "w": "disturbance",
+  "passage": "Ecologists have found that a moderate disturbance, such as a small fire or a fallen tree, can actually increase a forest's diversity. The opening in the canopy lets sunlight reach the ground, allowing new plants to take hold.",
+  "form": "disturbance",
+  "wrong_words": [
+   "safeguard",
+   "inheritance",
+   "supplement"
+  ],
+  "meaning": "Disruption",
+  "wrong_meanings": [
+   "Slow growth",
+   "Seasonal change",
+   "Warning sign"
+  ]
+ },
+ {
+  "w": "domain",
+  "passage": "For centuries, astronomy was the domain of wealthy amateurs and a few university scholars. Only after affordable telescopes appeared did ordinary hobbyists begin to make discoveries of their own.",
+  "form": "domain",
+  "wrong_words": [
+   "rival",
+   "symptom",
+   "burden"
+  ],
+  "meaning": "Area of activity",
+  "wrong_meanings": [
+   "Public holiday",
+   "Written rule",
+   "Distant place"
+  ]
+ },
+ {
+  "w": "dominance",
+  "passage": "In many wolf packs, a pair of breeding adults maintains dominance through posture and vocal signals rather than constant fighting. Younger wolves defer to them, which keeps conflict within the group to a minimum.",
+  "form": "dominance",
+  "wrong_words": [
+   "equality",
+   "hunger",
+   "friendship"
+  ],
+  "meaning": "Superior position",
+  "wrong_meanings": [
+   "Close cooperation",
+   "Natural beauty",
+   "Growing fear"
+  ]
+ },
+ {
+  "w": "elastic",
+  "passage": "Tendons in the human leg are remarkably elastic: they stretch as the foot lands and then spring back, returning much of the stored energy to the next step. This recoil helps runners cover long distances without tiring quickly.",
+  "form": "elastic",
+  "wrong_words": [
+   "brittle",
+   "heavy",
+   "porous"
+  ],
+  "meaning": "Able to stretch",
+  "wrong_meanings": [
+   "Very smooth",
+   "Easily broken",
+   "Slightly warm"
+  ]
+ },
+ {
+  "w": "enforcement",
+  "passage": "The treaty banned the hunting of certain whales, but weak enforcement allowed illegal fleets to keep operating for years. Only after nations agreed to inspect ships at sea did the violations begin to decline.",
+  "form": "enforcement",
+  "wrong_words": [
+   "repeal",
+   "exemption",
+   "criticism"
+  ],
+  "meaning": "Ensuring compliance",
+  "wrong_meanings": [
+   "Gradual reform",
+   "Public debate",
+   "Written approval"
+  ]
+ },
+ {
+  "w": "fabric",
+  "passage": "Historians sometimes describe small local institutions, such as churches, clubs, and unions, as the fabric of a community. When such groups disappear, the ties that hold neighbors together can slowly unravel.",
+  "form": "fabric",
+  "wrong_words": [
+   "boundary",
+   "purpose",
+   "surplus"
+  ],
+  "meaning": "Underlying structure",
+  "wrong_meanings": [
+   "Soft clothing",
+   "Brightly colored pattern",
+   "Common practice"
+  ]
+ },
+ {
+  "w": "harvest",
+  "passage": "Farmers in the valley depend on a good harvest to pay their debts, and a single poor season can force them to sell their land. For that reason, the weeks before the first frost are tense and busy.",
+  "form": "harvest",
+  "wrong_words": [
+   "planting",
+   "tax",
+   "festival"
+  ],
+  "meaning": "Gathered crop",
+  "wrong_meanings": [
+   "Tool for farming",
+   "Winter storage",
+   "Payment for work"
+  ]
+ },
+ {
+  "w": "identical",
+  "passage": "Scientists studying twins often compare identical pairs, who share nearly all their genes, with fraternal pairs, who do not. If the first group resembles each other more than the second does, genes probably play a role.",
+  "form": "identical",
+  "wrong_words": [
+   "unrelated",
+   "adjacent",
+   "reluctant"
+  ],
+  "meaning": "Exactly alike",
+  "wrong_meanings": [
+   "Roughly similar",
+   "Closely related",
+   "Equally famous"
+  ]
+ },
+ {
+  "w": "indirect",
+  "passage": "Astronomers rarely observe a distant planet's gravity directly. Instead, astronomers rely on indirect evidence, such as the slight wobble of the planet's star, to infer that an unseen world is tugging on it.",
+  "form": "indirect",
+  "wrong_words": [
+   "conclusive",
+   "immediate",
+   "obvious"
+  ],
+  "meaning": "Not straightforward",
+  "wrong_meanings": [
+   "Poorly explained",
+   "Widely accepted",
+   "Completely wrong"
+  ]
+ },
+ {
+  "w": "infinite",
+  "passage": "Ancient thinkers wondered whether the universe was finite or infinite. If space stretched on forever, they reasoned, then no traveler could ever reach an edge, however far or fast he sailed.",
+  "form": "infinite",
+  "wrong_words": [
+   "narrow",
+   "familiar",
+   "silent"
+  ],
+  "meaning": "Without limit",
+  "wrong_meanings": [
+   "Very old",
+   "Easily measured",
+   "Highly complex"
+  ]
+ },
+ {
+  "w": "influential",
+  "passage": "Few thinkers of her era were as influential as the political philosopher whose pamphlets circulated across the continent. Revolutionaries quoted her arguments in public debates, and even her critics felt obliged to respond.",
+  "form": "influential",
+  "wrong_words": [
+   "forgotten",
+   "anonymous",
+   "cautious"
+  ],
+  "meaning": "Highly persuasive",
+  "wrong_meanings": [
+   "Well paid",
+   "Frequently moving",
+   "Newly famous"
+  ]
+ },
+ {
+  "w": "manipulation",
+  "passage": "Critics accused the advertisers of manipulation, noting that the campaign played on parents' fears rather than offering any facts about the product. Consumers who recognized the tactic were far less likely to be swayed.",
+  "form": "manipulation",
+  "wrong_words": [
+   "education",
+   "assistance",
+   "observation"
+  ],
+  "meaning": "Unfair control",
+  "wrong_meanings": [
+   "Careful repair",
+   "Public display",
+   "Gentle teaching"
+  ]
+ },
+ {
+  "w": "minimize",
+  "passage": "To minimize the risk of spreading invasive seeds, hikers in the preserve are asked to scrub their boots before entering. The rule is easy to follow and costs nothing, yet it greatly lowers the chance of new infestations.",
+  "form": "minimize",
+  "wrong_words": [
+   "increase",
+   "ignore",
+   "advertise"
+  ],
+  "meaning": "Reduce greatly",
+  "wrong_meanings": [
+   "Make smaller in size",
+   "Hide from view",
+   "Judge unfairly"
+  ]
+ },
+ {
+  "w": "monetary",
+  "passage": "Not all the benefits of a public park are monetary. Residents may never pay to enter it, yet they gain cleaner air, quiet places to gather, and a stronger sense of community, all of which are difficult to price.",
+  "form": "monetary",
+  "wrong_words": [
+   "emotional",
+   "seasonal",
+   "geographic"
+  ],
+  "meaning": "Involving money",
+  "wrong_meanings": [
+   "Done in secret",
+   "Based on law",
+   "Lasting a short time"
+  ]
+ },
+ {
+  "w": "mortality",
+  "passage": "Public health records show that child mortality dropped dramatically in the twentieth century. Vaccines, sanitation, and better nutrition meant that far more infants survived to adulthood than in earlier generations.",
+  "form": "mortality",
+  "wrong_words": [
+   "fertility",
+   "immigration",
+   "literacy"
+  ],
+  "meaning": "Death rate",
+  "wrong_meanings": [
+   "Level of income",
+   "Length of schooling",
+   "Quality of care"
+  ]
+ },
+ {
+  "w": "peasant",
+  "passage": "In medieval Europe, most people were peasants who farmed small plots and paid part of their crop to a landowner. Bad harvests could leave a family hungry, and few had any chance to leave the village where they were born.",
+  "form": "peasants",
+  "wrong_words": [
+   "merchants",
+   "scholars",
+   "soldiers"
+  ],
+  "meaning": "Poor farmers",
+  "wrong_meanings": [
+   "Wealthy landowners",
+   "Traveling traders",
+   "Skilled builders"
+  ]
+ },
+ {
+  "w": "rhythm",
+  "passage": "Many animals follow a daily rhythm that is regulated by an internal clock. Even when scientists keep them in constant darkness, the animals continue to sleep and wake in a cycle close to twenty-four hours.",
+  "form": "rhythm",
+  "wrong_words": [
+   "volume",
+   "disorder",
+   "ancestry"
+  ],
+  "meaning": "Regular pattern",
+  "wrong_meanings": [
+   "Sudden change",
+   "Loud noise",
+   "Faint trace"
+  ]
+ },
+ {
+  "w": "sensible",
+  "passage": "Faced with mounting debts, the shopkeeper made the sensible decision to sell a few unused items instead of borrowing more. Within a year she had paid off her loans and still kept the business running.",
+  "form": "sensible",
+  "wrong_words": [
+   "glamorous",
+   "hasty",
+   "generous"
+  ],
+  "meaning": "Practical",
+  "wrong_meanings": [
+   "Easily upset",
+   "Able to feel",
+   "Rather costly"
+  ]
+ },
+ {
+  "w": "treaty",
+  "passage": "After years of fighting over the border, the two kingdoms finally signed a treaty. It fixed the boundary along the river and guaranteed that merchants from either side could trade freely in the other's markets.",
+  "form": "treaty",
+  "wrong_words": [
+   "feud",
+   "census",
+   "blockade"
+  ],
+  "meaning": "Formal agreement",
+  "wrong_meanings": [
+   "Military victory",
+   "Trade route",
+   "Royal decree"
+  ]
+ },
+ {
+  "w": "trauma",
+  "passage": "Psychologists studying refugees have found that the trauma of leaving home can linger for years. Even after families are safe, ordinary sounds or smells may suddenly recall the events they fled.",
+  "form": "trauma",
+  "wrong_words": [
+   "boredom",
+   "triumph",
+   "routine"
+  ],
+  "meaning": "Lasting distress",
+  "wrong_meanings": [
+   "Minor injury",
+   "Sudden fame",
+   "Heavy exercise"
+  ]
+ },
+ {
+  "w": "tribe",
+  "passage": "Before the arrival of European settlers, many tribes in the region lived by hunting, fishing, and farming. Each had its own leaders and traditions, and neighboring groups often traded goods or formed alliances.",
+  "form": "tribes",
+  "wrong_words": [
+   "empires",
+   "guilds",
+   "armies"
+  ],
+  "meaning": "Cultural groups",
+  "wrong_meanings": [
+   "Rival armies",
+   "Trade routes",
+   "Ruling families"
+  ]
+ },
+ {
+  "w": "vegetation",
+  "passage": "On the windward side of the island, heavy rainfall supports thick, green vegetation, while the sheltered side stays dry and barren. The contrast is so sharp that hikers can cross from forest to desert in a single morning.",
+  "form": "vegetation",
+  "wrong_words": [
+   "pollution",
+   "wildlife",
+   "erosion"
+  ],
+  "meaning": "Plant life",
+  "wrong_meanings": [
+   "Farm animals",
+   "Fertile soil",
+   "Fallen leaves"
+  ]
+ },
+ {
+  "w": "legend",
+  "passage": "Local people tell a legend about a drowned village whose bells can still be heard beneath the waves on stormy nights. Historians doubt that any such village existed, but the story has survived for centuries.",
+  "form": "legend",
+  "wrong_words": [
+   "contract",
+   "forecast",
+   "diagram"
+  ],
+  "meaning": "Traditional story",
+  "wrong_meanings": [
+   "Detailed map",
+   "Official record",
+   "Personal letter"
+  ]
+ },
+ {
+  "w": "interrupt",
+  "passage": "Deep sleep is vital for memory, so frequent noise at night can interrupt the process by which the brain stores new information. People who are repeatedly awakened often perform worse on tests the next day.",
+  "form": "interrupt",
+  "wrong_words": [
+   "improve",
+   "record",
+   "predict"
+  ],
+  "meaning": "Break into",
+  "wrong_meanings": [
+   "Slow down",
+   "Put away",
+   "Look over"
+  ]
+ },
+ {
+  "w": "dissolve",
+  "passage": "When salt is stirred into water, the crystals dissolve and seem to disappear, though the water now tastes salty. The salt has not been destroyed; its particles are simply spread evenly through the liquid.",
+  "form": "dissolve",
+  "wrong_words": [
+   "freeze",
+   "evaporate",
+   "settle"
+  ],
+  "meaning": "Mix into liquid",
+  "wrong_meanings": [
+   "End formally",
+   "Fade from view",
+   "Break apart violently"
+  ]
+ },
+ {
+  "w": "span",
+  "passage": "Over the span of a single century, the village grew from a handful of farms into a thriving market town. Records from those years show steady increases in population, trade, and the number of schools.",
+  "form": "span",
+  "wrong_words": [
+   "break",
+   "summit",
+   "cause"
+  ],
+  "meaning": "Stretch of time",
+  "wrong_meanings": [
+   "Distance across",
+   "Sudden change",
+   "Fixed limit"
+  ]
+ },
+ {
+  "w": "unity",
+  "passage": "During the crisis, leaders from rival parties appealed for unity, urging citizens to set aside old quarrels and work together. Their message resonated, and volunteers from every neighborhood joined the relief effort.",
+  "form": "unity",
+  "wrong_words": [
+   "rivalry",
+   "secrecy",
+   "uniformity"
+  ],
+  "meaning": "Togetherness",
+  "wrong_meanings": [
+   "Strict obedience",
+   "Equal wealth",
+   "Single leader"
+  ]
+ },
+ {
+  "w": "sketch",
+  "passage": "Before painting the final mural, the artist sketched the composition in charcoal on the bare wall. The loose lines let her adjust the figures' positions easily, and she erased several of them before committing to color.",
+  "form": "sketched",
+  "wrong_words": [
+   "framed",
+   "shipped",
+   "wrapped"
+  ],
+  "meaning": "Drew roughly",
+  "wrong_meanings": [
+   "Painted finely",
+   "Sold publicly",
+   "Copied exactly"
+  ]
+ },
+ {
+  "w": "interact",
+  "passage": "Chemists were surprised to find that the two medicines interact when taken together, weakening each other's effects. Doctors now warn patients to space the doses several hours apart.",
+  "form": "interact",
+  "wrong_words": [
+   "compete",
+   "dissolve",
+   "expire"
+  ],
+  "meaning": "Affect each other",
+  "wrong_meanings": [
+   "Take turns",
+   "Work separately",
+   "Cancel completely"
+  ]
+ },
+ {
+  "w": "forum",
+  "passage": "In ancient Rome, the central marketplace doubled as a public forum where citizens argued about laws and elections. Speakers climbed onto platforms to address the crowd, and ordinary shoppers often stopped to listen.",
+  "form": "forum",
+  "wrong_words": [
+   "prison",
+   "granary",
+   "fortress"
+  ],
+  "meaning": "Place for discussion",
+  "wrong_meanings": [
+   "Court of law",
+   "Crowded market",
+   "Rough draft"
+  ]
+ },
+ {
+  "w": "hedge",
+  "passage": "Asked directly whether the policy would work, the economist hedged, saying that results might vary and that more data were needed. Listeners expecting a clear answer left the lecture no more certain than before.",
+  "form": "hedged",
+  "wrong_words": [
+   "boasted",
+   "concluded",
+   "insisted"
+  ],
+  "meaning": "Avoided commitment",
+  "wrong_meanings": [
+   "Built a fence",
+   "Spoke loudly",
+   "Agreed eagerly"
+  ]
+ }
+]
