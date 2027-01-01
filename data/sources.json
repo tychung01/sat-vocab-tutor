@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "practice_tests": [
     {
       "test": 4,
@@ -95,6 +95,11 @@
       "test": "ACT Practice Test 4",
       "url": "https://www.act.org/content/dam/act/secured/documents/ACT-Test-Prep-ACT-Practice-Test-4-Form.pdf",
       "processed": "2026-11-05"
+    },
+    {
+      "test": "ACT Practice Test 5",
+      "url": "https://www.act.org/content/dam/act/secured/documents/ACT-Test-Prep-ACT-Practice-Test-5-Form.pdf",
+      "processed": "2027-01-01"
     }
   ]
 }

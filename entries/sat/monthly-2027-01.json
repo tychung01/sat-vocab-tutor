@@ -1,0 +1,802 @@
+[
+ {
+  "w": "endow",
+  "passage": "Many desert animals are well suited to heat. The fennec fox, for instance, is endowed with enormous ears that release body heat, a trait that helps it stay cool during scorching days.",
+  "form": "endowed",
+  "wrong_words": [
+   "deprived",
+   "burdened",
+   "troubled"
+  ],
+  "meaning": "Provided",
+  "wrong_meanings": [
+   "Sold",
+   "Forbidden",
+   "Disguised"
+  ]
+ },
+ {
+  "w": "ordain",
+  "passage": "The town's founding charter ordained that every household contribute labor to the repair of the common road each spring. Officials who ignored this rule could be fined by the assembly.",
+  "form": "ordained",
+  "wrong_words": [
+   "forgot",
+   "doubted",
+   "regretted"
+  ],
+  "meaning": "Decreed",
+  "wrong_meanings": [
+   "Rejected",
+   "Predicted",
+   "Explained"
+  ]
+ },
+ {
+  "w": "upend",
+  "passage": "Historians once believed the settlement was built entirely by local farmers. The discovery of foreign pottery beneath its walls threatened to upend that assumption and forced researchers to reconsider who lived there.",
+  "form": "upend",
+  "wrong_words": [
+   "confirm",
+   "reinforce",
+   "preserve"
+  ],
+  "meaning": "Overturn",
+  "wrong_meanings": [
+   "Postpone",
+   "Lift up",
+   "Describe"
+  ]
+ },
+ {
+  "w": "revert",
+  "passage": "Gardeners who stop mowing a lawn often notice that, within a few seasons, the grass begins to revert to the wild meadow it once was, as tall native plants reclaim the soil. The process is slow, but it happens in nearly every abandoned field.",
+  "form": "revert",
+  "wrong_words": [
+   "advance",
+   "escape",
+   "transfer"
+  ],
+  "meaning": "Return",
+  "wrong_meanings": [
+   "Reply",
+   "Retreat quickly",
+   "Become unstable"
+  ]
+ },
+ {
+  "w": "maneuver",
+  "passage": "The captain had only minutes to maneuver the ship through the narrow channel, turning the wheel carefully to avoid the hidden rocks on either side. A single error would have torn a hole in the hull.",
+  "form": "maneuver",
+  "wrong_words": [
+   "abandon",
+   "repair",
+   "anchor"
+  ],
+  "meaning": "Steer skillfully",
+  "wrong_meanings": [
+   "Tie up",
+   "Lift heavily",
+   "Speed up"
+  ]
+ },
+ {
+  "w": "navigate",
+  "passage": "Before satellites, sailors learned to navigate open water by measuring the angle of certain stars above the horizon, a skill that took years of practice to master. Without that knowledge, a crew could drift far off course.",
+  "form": "navigate",
+  "wrong_words": [
+   "imagine",
+   "describe",
+   "inhabit"
+  ],
+  "meaning": "Find a path",
+  "wrong_meanings": [
+   "Go swimming",
+   "Draw a map",
+   "Avoid danger"
+  ]
+ },
+ {
+  "w": "modest",
+  "passage": "Although the town's library held only a modest collection of about two thousand books, its librarians arranged exhibits so imaginative that visitors traveled from neighboring counties to see them. Word of the displays spread quickly.",
+  "form": "modest",
+  "wrong_words": [
+   "massive",
+   "lavish",
+   "famous"
+  ],
+  "meaning": "Small in scale",
+  "wrong_meanings": [
+   "Shy and humble",
+   "Proper",
+   "Inexpensive and plain"
+  ]
+ },
+ {
+  "w": "criteria",
+  "passage": "Before judging the science fair, the organizers published the criteria by which projects would be scored, including originality, clarity of method, and the strength of the evidence presented. Students who understood these standards were able to plan stronger entries.",
+  "form": "criteria",
+  "wrong_words": [
+   "rumors",
+   "rewards",
+   "penalties"
+  ],
+  "meaning": "Standards",
+  "wrong_meanings": [
+   "Rules of play",
+   "Opinions",
+   "Requirements for entry"
+  ]
+ },
+ {
+  "w": "correspondence",
+  "passage": "The archive preserves decades of correspondence between the two scientists, and the letters reveal how they quietly shared data long before their findings were published. Historians now use these records to trace how ideas moved between laboratories.",
+  "form": "correspondence",
+  "wrong_words": [
+   "competition",
+   "agreement",
+   "disagreement"
+  ],
+  "meaning": "Exchanged letters",
+  "wrong_meanings": [
+   "Close match",
+   "Newspaper reports",
+   "Travel records"
+  ]
+ },
+ {
+  "w": "dependence",
+  "passage": "The island's dependence on imported fuel became painfully clear when a storm halted shipping for three weeks and the lights in many homes went dark. Leaders later promised to build wind turbines to lessen it.",
+  "form": "dependence",
+  "wrong_words": [
+   "indifference",
+   "resistance",
+   "contribution"
+  ],
+  "meaning": "Reliance",
+  "wrong_meanings": [
+   "Trust",
+   "Addiction",
+   "Independence"
+  ]
+ },
+ {
+  "w": "displacement",
+  "passage": "The dam's construction caused the displacement of nearly four thousand villagers, who were moved to higher ground as the reservoir slowly filled the valley. Many of them never returned to their original homes, and entire communities were scattered across the region.",
+  "form": "displacement",
+  "wrong_words": [
+   "protection",
+   "education",
+   "enrichment"
+  ],
+  "meaning": "Forced relocation",
+  "wrong_meanings": [
+   "Replacement",
+   "Loss of memory",
+   "Measurement of water"
+  ]
+ },
+ {
+  "w": "friction",
+  "passage": "Engineers add oil to machinery to reduce friction between moving parts, since the constant rubbing of metal against metal would otherwise generate heat and wear the components down. Mechanics check this regularly to keep machines running smoothly.",
+  "form": "friction",
+  "wrong_words": [
+   "weight",
+   "vibration",
+   "pressure"
+  ],
+  "meaning": "Resistance from rubbing",
+  "wrong_meanings": [
+   "Disagreement",
+   "Heat",
+   "Electricity"
+  ]
+ },
+ {
+  "w": "inhibition",
+  "passage": "The drama teacher noticed that once students shed their inhibition about performing in front of others, they spoke more loudly and experimented with bolder choices. The change was gradual, but by the end of the term the class performed with confidence.",
+  "form": "inhibition",
+  "wrong_words": [
+   "enthusiasm",
+   "preparation",
+   "talent"
+  ],
+  "meaning": "Self-restraint",
+  "wrong_meanings": [
+   "Prohibition",
+   "Slowed chemical process",
+   "Fear of failure in school"
+  ]
+ },
+ {
+  "w": "invasion",
+  "passage": "The invasion of the lake by an aggressive species of mussel devastated native populations, because the newcomers consumed so much plankton that little remained for other creatures. Wildlife officials are still searching for ways to slow its spread.",
+  "form": "invasion",
+  "wrong_words": [
+   "recovery",
+   "protection",
+   "survey"
+  ],
+  "meaning": "Hostile intrusion",
+  "wrong_meanings": [
+   "Military attack",
+   "Invasion of privacy",
+   "Gradual change"
+  ]
+ },
+ {
+  "w": "portrayal",
+  "passage": "The novel's portrayal of life in a nineteenth-century mill town drew on months of interviews, and readers praised its vivid depiction of the workers' long days and crowded homes. Historians, however, noted that some details had been softened for dramatic effect.",
+  "form": "portrayal",
+  "wrong_words": [
+   "rejection",
+   "summary",
+   "replacement"
+  ],
+  "meaning": "Depiction",
+  "wrong_meanings": [
+   "Acting role",
+   "Betrayal",
+   "Photograph"
+  ]
+ },
+ {
+  "w": "rationality",
+  "passage": "Classical economists often assumed a high degree of rationality among consumers, but later researchers showed that people's decisions are frequently swayed by habit, mood, and the way choices are presented. Experiments, however, suggest that real choices are often guided by habit and emotion.",
+  "form": "rationality",
+  "wrong_words": [
+   "generosity",
+   "curiosity",
+   "loyalty"
+  ],
+  "meaning": "Reasoned thinking",
+  "wrong_meanings": [
+   "Calculation",
+   "Sanity",
+   "Fairness"
+  ]
+ },
+ {
+  "w": "realism",
+  "passage": "The painter's realism was so precise that viewers could make out every wrinkle in the farmer's hands and every worn thread in his coat, as if looking at a photograph. Such exacting detail earned him a reputation among collectors across Europe.",
+  "form": "realism",
+  "wrong_words": [
+   "abstraction",
+   "fantasy",
+   "humor"
+  ],
+  "meaning": "Lifelike accuracy",
+  "wrong_meanings": [
+   "Practical attitude",
+   "Harsh honesty",
+   "Political belief"
+  ]
+ },
+ {
+  "w": "transparency",
+  "passage": "Citizens demanded greater transparency from the city government, asking that budgets and contracts be published online so that anyone could see how public money was being spent. Officials agreed to begin posting the records within the year.",
+  "form": "transparency",
+  "wrong_words": [
+   "secrecy",
+   "efficiency",
+   "authority"
+  ],
+  "meaning": "Openness",
+  "wrong_meanings": [
+   "Clearness of glass",
+   "Speed",
+   "Simplicity"
+  ]
+ },
+ {
+  "w": "validity",
+  "passage": "The psychologist questioned the validity of the survey's conclusions, noting that the participants had been chosen from a single neighborhood and could not represent the wider population. Without a broader sample, he argued, the results could not be trusted.",
+  "form": "validity",
+  "wrong_words": [
+   "popularity",
+   "brevity",
+   "originality"
+  ],
+  "meaning": "Soundness",
+  "wrong_meanings": [
+   "Legal permission",
+   "Length of time",
+   "Usefulness"
+  ]
+ },
+ {
+  "w": "qualitative",
+  "passage": "Rather than counting responses, the researchers conducted qualitative interviews, listening closely to how residents described their neighborhood and what the place meant to them. Such accounts, although harder to summarize in a chart, revealed motives that numbers alone could not show.",
+  "form": "qualitative",
+  "wrong_words": [
+   "numerical",
+   "statistical",
+   "hurried"
+  ],
+  "meaning": "Based on descriptions",
+  "wrong_meanings": [
+   "High in quality",
+   "Carefully limited",
+   "Very expensive"
+  ]
+ },
+ {
+  "w": "quantitative",
+  "passage": "A quantitative analysis of the weather records showed that annual rainfall had doubled since 1950, a change that could be measured precisely and compared across regions. Such precise figures gave planners a firm basis for their decisions.",
+  "form": "quantitative",
+  "wrong_words": [
+   "sentimental",
+   "poetic",
+   "casual"
+  ],
+  "meaning": "Measurable in numbers",
+  "wrong_meanings": [
+   "Large in size",
+   "Carefully planned",
+   "Based on opinion"
+  ]
+ },
+ {
+  "w": "utterance",
+  "passage": "The linguist recorded each utterance made by the toddlers, noting that their spoken phrases grew longer and more complex as the months passed. The earliest were single syllables, but within a year the children were speaking in short phrases.",
+  "form": "utterance",
+  "wrong_words": [
+   "gesture",
+   "footstep",
+   "signature"
+  ],
+  "meaning": "Spoken statement",
+  "wrong_meanings": [
+   "Total silence",
+   "Final word",
+   "Complete sentence"
+  ]
+ },
+ {
+  "w": "simplify",
+  "passage": "The museum's new diagrams simplify a complicated process, reducing an elaborate series of chemical reactions to four clear steps that visitors can follow at a glance. Teachers often use them when introducing the topic to beginners.",
+  "form": "simplify",
+  "wrong_words": [
+   "obscure",
+   "complicate",
+   "exaggerate"
+  ],
+  "meaning": "Make easier",
+  "wrong_meanings": [
+   "Shorten",
+   "Hide",
+   "Make less expensive"
+  ]
+ },
+ {
+  "w": "closure",
+  "passage": "The closure of the region's only steel mill left thousands of workers without jobs, and the surrounding shops and restaurants soon struggled as well. Local leaders urged the company to reconsider, but the decision had already been made, and the gates were locked by summer.",
+  "form": "closure",
+  "wrong_words": [
+   "expansion",
+   "renovation",
+   "celebration"
+  ],
+  "meaning": "Shutdown",
+  "wrong_meanings": [
+   "Sense of finality",
+   "Secret plan",
+   "Tight seal"
+  ]
+ },
+ {
+  "w": "classify",
+  "passage": "Botanists classify plants into families by comparing features such as flower structure and seed type, which allows them to see how distantly related species share common ancestors. Modern genetic testing has sometimes confirmed these groupings and sometimes overturned them.",
+  "form": "classify",
+  "wrong_words": [
+   "invent",
+   "harvest",
+   "ignore"
+  ],
+  "meaning": "Sort into groups",
+  "wrong_meanings": [
+   "Keep secret",
+   "Rank by quality",
+   "Describe in detail"
+  ]
+ },
+ {
+  "w": "diagnose",
+  "passage": "The mechanic was able to diagnose the strange rattling noise within minutes, tracing it to a loose bracket near the exhaust rather than to the engine itself. Such skill comes from years of listening to engines.",
+  "form": "diagnose",
+  "wrong_words": [
+   "cause",
+   "disguise",
+   "imitate"
+  ],
+  "meaning": "Identify the cause of",
+  "wrong_meanings": [
+   "Cure",
+   "Predict",
+   "Repair"
+  ]
+ },
+ {
+  "w": "accelerate",
+  "passage": "Warmer temperatures accelerate the decay of fallen leaves, since bacteria and fungi break down plant material much faster when conditions are moist and mild. This is why forests in warm, wet regions clear their floors so quickly, while cold ones build up thick layers.",
+  "form": "accelerate",
+  "wrong_words": [
+   "prevent",
+   "conceal",
+   "interrupt"
+  ],
+  "meaning": "Speed up",
+  "wrong_meanings": [
+   "Begin",
+   "Drive a car",
+   "Measure"
+  ]
+ },
+ {
+  "w": "activate",
+  "passage": "Pressing the small red button will activate the alarm, which then sounds throughout the building until a staff member enters the correct code to silence it. Only then will the building's doors unlock again, and the staff may resume work.",
+  "form": "activate",
+  "wrong_words": [
+   "repair",
+   "disguise",
+   "inspect"
+  ],
+  "meaning": "Switch on",
+  "wrong_meanings": [
+   "Make busy",
+   "Make lively",
+   "Recruit"
+  ]
+ },
+ {
+  "w": "adaptive",
+  "passage": "The bird's adaptive feeding habits helped it survive the harsh winter: when insects disappeared, it switched easily to seeds and berries. Its ability to shift foods kept the population stable when others declined.",
+  "form": "adaptive",
+  "wrong_words": [
+   "rigid",
+   "fragile",
+   "wasteful"
+  ],
+  "meaning": "Able to adjust",
+  "wrong_meanings": [
+   "Helpful to others",
+   "Gradual",
+   "Unusually quick"
+  ]
+ },
+ {
+  "w": "approximation",
+  "passage": "Three point one four is a convenient approximation of pi, close enough for most classroom problems even though the true value continues forever without repeating. Engineers rarely need more digits than that in daily work.",
+  "form": "approximation",
+  "wrong_words": [
+   "calculation",
+   "measurement",
+   "proof"
+  ],
+  "meaning": "Close estimate",
+  "wrong_meanings": [
+   "Guess at random",
+   "Rough sketch",
+   "Comparison"
+  ]
+ },
+ {
+  "w": "circulation",
+  "passage": "Regular exercise improves circulation, and the steady movement of blood through the body delivers oxygen to the muscles and carries waste away. Without this constant flow, the tissues would quickly begin to fail.",
+  "form": "circulation",
+  "wrong_words": [
+   "digestion",
+   "hearing",
+   "breathing"
+  ],
+  "meaning": "Movement through a system",
+  "wrong_meanings": [
+   "Newspaper sales",
+   "Spread of news",
+   "Walking around"
+  ]
+ },
+ {
+  "w": "civilization",
+  "passage": "The fertile river valley nurtured an early civilization whose farmers, priests, and traders built cities, wrote laws, and developed a calendar that guided planting. Its ruins, discovered centuries later, still astonish archaeologists with their precision.",
+  "form": "civilization",
+  "wrong_words": [
+   "expedition",
+   "wilderness",
+   "rebellion"
+  ],
+  "meaning": "Advanced society",
+  "wrong_meanings": [
+   "Good manners",
+   "Way of life",
+   "Native tribe"
+  ]
+ },
+ {
+  "w": "comparative",
+  "passage": "The museum's exhibit offers a comparative study of Greek and Roman sculpture, placing statues side by side so that visitors can see how each culture idealized the human body differently. The juxtaposition was designed to sharpen how visitors notice small details.",
+  "form": "comparative",
+  "wrong_words": [
+   "scattered",
+   "fictional",
+   "tedious"
+  ],
+  "meaning": "Involving comparison",
+  "wrong_meanings": [
+   "Fairly good",
+   "Relative",
+   "Competitive"
+  ]
+ },
+ {
+  "w": "conditional",
+  "passage": "The job offer was conditional on a satisfactory background check, so the candidate could not begin work until the results arrived. When the paperwork was delayed, the start date was pushed back to the following month.",
+  "form": "conditional",
+  "wrong_words": [
+   "immediate",
+   "unnecessary",
+   "permanent"
+  ],
+  "meaning": "Dependent on terms",
+  "wrong_meanings": [
+   "Temporary",
+   "Doubtful",
+   "Generous"
+  ]
+ },
+ {
+  "w": "coordination",
+  "passage": "Rescue efforts after the earthquake required close coordination between fire crews, hospitals, and volunteers, so that supplies reached the neighborhoods that needed them most. Radio links and shared maps allowed them to divide the work effectively, and few people were left without aid.",
+  "form": "coordination",
+  "wrong_words": [
+   "competition",
+   "hesitation",
+   "delay"
+  ],
+  "meaning": "Organized teamwork",
+  "wrong_meanings": [
+   "Physical balance",
+   "Supervision",
+   "Payment"
+  ]
+ },
+ {
+  "w": "derivative",
+  "passage": "Critics dismissed the film as derivative, complaining that its plot, characters, and even its jokes had been borrowed from better-known movies made years earlier. One reviewer wrote that watching it felt like a tour of familiar scenes.",
+  "form": "derivative",
+  "wrong_words": [
+   "innovative",
+   "forgettable",
+   "ambitious"
+  ],
+  "meaning": "Lacking originality",
+  "wrong_meanings": [
+   "Mathematical",
+   "Related to money",
+   "Causing anger"
+  ]
+ },
+ {
+  "w": "elimination",
+  "passage": "The elimination of smallpox, achieved through decades of worldwide vaccination, stands as one of the greatest successes in the history of public health. Health workers still cite the campaign as a model for tackling other illnesses.",
+  "form": "elimination",
+  "wrong_words": [
+   "spread",
+   "study",
+   "detection"
+  ],
+  "meaning": "Complete removal",
+  "wrong_meanings": [
+   "Defeat in a contest",
+   "Waste disposal",
+   "Reduction"
+  ]
+ },
+ {
+  "w": "equivalence",
+  "passage": "The chart shows the equivalence between metric and imperial units, so a reader can see at once that a kilometer is roughly five-eighths of a mile. Such conversions save time when recipes or maps use unfamiliar measures.",
+  "form": "equivalence",
+  "wrong_words": [
+   "difference",
+   "conflict",
+   "distance"
+  ],
+  "meaning": "Equal value",
+  "wrong_meanings": [
+   "Similarity in looks",
+   "Balance",
+   "Replacement"
+  ]
+ },
+ {
+  "w": "flexibility",
+  "passage": "The new position offered flexibility in choosing working hours, which allowed parents to arrange their schedules around school pickups and family needs. Employees said this benefit mattered more to them than a higher salary.",
+  "form": "flexibility",
+  "wrong_words": [
+   "rigidity",
+   "security",
+   "prestige"
+  ],
+  "meaning": "Ability to adapt",
+  "wrong_meanings": [
+   "Bendability",
+   "Strength",
+   "Generosity"
+  ]
+ },
+ {
+  "w": "generalization",
+  "passage": "Saying that all teenagers are careless is an unfair generalization, because it draws a sweeping conclusion from a handful of observations and ignores the many who are thoughtful. A careful writer would instead describe the particular students observed.",
+  "form": "generalization",
+  "wrong_words": [
+   "quotation",
+   "confession",
+   "compliment"
+  ],
+  "meaning": "Broad claim",
+  "wrong_meanings": [
+   "Common rule",
+   "Summary",
+   "Careful study"
+  ]
+ },
+ {
+  "w": "indicator",
+  "passage": "Rising unemployment is often an indicator of a weakening economy, since businesses that are struggling tend to lay off workers before they close entirely. Economists therefore watch job reports closely each month.",
+  "form": "indicator",
+  "wrong_words": [
+   "antidote",
+   "obstacle",
+   "excuse"
+  ],
+  "meaning": "Sign",
+  "wrong_meanings": [
+   "Pointer on a device",
+   "Instruction",
+   "Prediction"
+  ]
+ },
+ {
+  "w": "integration",
+  "passage": "The integration of new technology into the classrooms took several years, as teachers needed time to learn the tools and to fold them into existing lessons. Eventually, students were creating projects that teachers had never imagined.",
+  "form": "integration",
+  "wrong_words": [
+   "removal",
+   "rejection",
+   "purchase"
+  ],
+  "meaning": "Blending into a whole",
+  "wrong_meanings": [
+   "Desegregation",
+   "Calculation",
+   "Improvement"
+  ]
+ },
+ {
+  "w": "migration",
+  "passage": "The annual migration of monarch butterflies spans thousands of miles, as millions of insects travel from Canada to the mountains of central Mexico each autumn. Scientists still study how the tiny creatures find their way so precisely.",
+  "form": "migration",
+  "wrong_words": [
+   "hibernation",
+   "extinction",
+   "reproduction"
+  ],
+  "meaning": "Seasonal journey",
+  "wrong_meanings": [
+   "Permanent settlement",
+   "Escape",
+   "Movement of data"
+  ]
+ },
+ {
+  "w": "modification",
+  "passage": "A slight modification to the recipe, replacing some butter with oil, made the bread lighter without changing its flavor noticeably. Tasters preferred it, and the bakery adopted the new version permanently.",
+  "form": "modification",
+  "wrong_words": [
+   "duplication",
+   "cancellation",
+   "announcement"
+  ],
+  "meaning": "Small change",
+  "wrong_meanings": [
+   "Restriction",
+   "Improvement in quality",
+   "Replacement"
+  ]
+ },
+ {
+  "w": "orientation",
+  "passage": "The temple's orientation toward the east allowed the rising sun to shine through its doorway on the day of the spring equinox, lighting an altar at the far end. Measurements taken at the site confirmed that the alignment was deliberate.",
+  "form": "orientation",
+  "wrong_words": [
+   "decoration",
+   "height",
+   "age"
+  ],
+  "meaning": "Direction it faces",
+  "wrong_meanings": [
+   "Introduction session",
+   "Attitude",
+   "Preference"
+  ]
+ },
+ {
+  "w": "replication",
+  "passage": "Successful replication of the experiment by independent laboratories made the result far more convincing, since a single study can be influenced by chance or by error. Scientists therefore treat any surprising finding with caution until others have repeated it.",
+  "form": "replication",
+  "wrong_words": [
+   "publication",
+   "funding",
+   "criticism"
+  ],
+  "meaning": "Repeating to confirm",
+  "wrong_meanings": [
+   "Copying a design",
+   "Reproduction of living things",
+   "Reply"
+  ]
+ },
+ {
+  "w": "progression",
+  "passage": "The curator arranged the paintings to show the progression of the artist's style, beginning with dark early portraits and ending with bright, loose landscapes. Visitors could follow the change room by room, as if walking through the painter's career.",
+  "form": "progression",
+  "wrong_words": [
+   "rejection",
+   "interruption",
+   "imitation"
+  ],
+  "meaning": "Gradual development",
+  "wrong_meanings": [
+   "Promotion",
+   "Mathematical series",
+   "Procession"
+  ]
+ },
+ {
+  "w": "shallow",
+  "passage": "Because the stream was so shallow, the hikers could wade across it without wetting their knees, and even small pebbles on the bottom remained visible. Children played at its edge all afternoon, and nobody worried about the current.",
+  "form": "shallow",
+  "wrong_words": [
+   "turbulent",
+   "polluted",
+   "frozen"
+  ],
+  "meaning": "Not deep",
+  "wrong_meanings": [
+   "Lacking thought",
+   "Narrow",
+   "Slow-moving"
+  ]
+ },
+ {
+  "w": "spatial",
+  "passage": "Architects need strong spatial skills, since they must picture a finished building in three dimensions from flat drawings and understand how rooms will fit together. Practice with models and sketches can strengthen these abilities over time.",
+  "form": "spatial",
+  "wrong_words": [
+   "verbal",
+   "musical",
+   "financial"
+  ],
+  "meaning": "Involving space",
+  "wrong_meanings": [
+   "Related to outer space",
+   "Temporary",
+   "Roomy"
+  ]
+ },
+ {
+  "w": "simulation",
+  "passage": "Engineers ran a computer simulation of the bridge under heavy winds, which allowed them to spot a weakness in the design without risking any real structure. Such testing has become routine in modern design, saving both time and money.",
+  "form": "simulation",
+  "wrong_words": [
+   "celebration",
+   "dispute",
+   "inspection"
+  ],
+  "meaning": "Imitation of a process",
+  "wrong_meanings": [
+   "Pretense",
+   "Game",
+   "Exaggeration"
+  ]
+ }
+]
